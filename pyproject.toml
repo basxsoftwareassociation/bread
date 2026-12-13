@@ -42,9 +42,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-all = ["docxtpl", "pymupdf", "hypothesis[django]", "django_dynamic_fixture", "defusedxml"]
+all = ["docform>=1.1.0", "pymupdf", "hypothesis[django]", "django_dynamic_fixture", "defusedxml"]
 testing = ["hypothesis[django]", "django_dynamic_fixture"]
-document_templates = ["docxtpl", "defusedxml"]
+document_templates = ["docform>=1.1.0", "defusedxml"]
 pdf = ["pymupdf"]
 
 [project.urls]
