@@ -17,7 +17,7 @@ from django.utils.dateformat import DateFormat
 from django.utils.timezone import now
 from django.utils.translation import get_language
 from django.utils.translation import gettext_lazy as _
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from jinja2.sandbox import SandboxedEnvironment
 
 from basxbread import utils
